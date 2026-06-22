@@ -1,13 +1,154 @@
-/target
-/local
+# ============================
+# Java / Maven build artifacts
+# ============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
 
-# Eclipse, Netbeans and IntelliJ files
-/.*
-!.gitignore
-/nbproject
-/*.ipr
-/*.iws
-/*.iml
+# ============================
+# IDE specific - IntelliJ IDEA
+# ============================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+*.class
+*.log
 
-# Repository wide ignore mac DS_Store files
+# IntelliJ specific files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/mongoSettings.xml
+.idea/**/runConfigurations.xml
+
+# ============================
+# Eclipse
+# ============================
+.classpath
+.project
+.settings/
+bin/
+*.launch
+.metadata/
+.apt_generated/
+.factorypath
+.springBeans
+
+# ============================
+# NetBeans
+# ============================
+/nbproject/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+*.nbm
+
+# ============================
+# VS Code
+# ============================
+.vscode/
+*.code-workspace
+
+# ============================
+# Operating System files
+# ============================
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================
+# Logs and temporary files
+# ============================
+*.log
+*.tmp
+*.temp
+logs/
+*.swp
+*.swo
+*~
+
+# ============================
+# Application-specific
+# ============================
+/local/
+/application.properties
+/application-dev.properties
+/application-prod.properties
+*.pid
+*.lock
+.attach_pid*
+
+# ============================
+# Testing
+# ============================
+test-output/
+*.test
+*.testlog
+coverage/
+*.report
+*.html
+
+# ============================
+# Docker
+# ============================
+*.pid
+docker-compose.override.yml
+
+# ============================
+# Misc
+# ============================
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.war
+*.ear
+*.bak
+*.orig
+
+# ============================
+# Sensitive data (optional but recommended)
+# ============================
+# .env
+# secrets.properties
+# application-secrets.properties
